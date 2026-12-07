@@ -41,10 +41,10 @@ flowchart LR
 | System | Visibility | Focus & Verified Outcomes | Stack |
 | :--- | :--- | :--- | :--- |
 | [**`ai-governance-harness-toolkit`**](https://github.com/mario89torres/ai-governance-harness-toolkit) | Public Repository | Deterministic `Pre/Post-ToolUse` guardrails (`AGENTS.md`), Shannon devigging, Monte Carlo ruin simulator, and `CUSUM` drift radar. | `Node.js` · `Python` |
-| [**`enterprise-financial-rag-agent`**](https://github.com/mario89torres/enterprise-financial-rag-agent) | Public Repository | Agentic **RAG** with hybrid Markdown/PDF ingestion, `Chroma DB`, calculator tools, Streamlit UI, and abstention evals. | `Python` · `LangChain` |
-| [**`conversational-cv-agent`**](https://github.com/mario89torres/conversational-cv-agent) | Public Repository | Open-Responses (`/v1/responses`) & A2A (`/.well-known/agent-card.json`) **LLM** agent with SSE streaming, rate limits, and `Pytest` tests. | `FastAPI` · `Docker` |
+| [**`enterprise-financial-rag-agent`**](https://github.com/mario89torres/enterprise-financial-rag-agent) | Public · [**Live demo**](https://huggingface.co/spaces/toiram/meridian-financial-rag-agent) | Investor-relations **RAG** agent: hybrid retrieval (`Chroma` + `BM25`, RRF), evidence guardrail that abstains instead of guessing, calculator tool, and a 20-question evaluation in CI. | `Python` · `Chroma` · `BM25` · `Gemini` · `Streamlit` |
+| [**`conversational-cv-agent`**](https://github.com/mario89torres/conversational-cv-agent) | Public · [**Chat with it**](https://toiram-mario-torres-cv-agent.hf.space) | Recruiter chat grounded only in my public CV: Open Responses API (`/v1/responses`) with real token streaming, A2A agent card, prompt-injection defenses, per-IP and daily limits, `Pytest` contract tests. | `FastAPI` · `Gemini` · `Docker` |
 | [**`agentic-docs-as-code-compiler`**](https://github.com/mario89torres/agentic-docs-as-code-compiler) | Public Repository | Deterministic `HTML/SVG → PDF` compiler with XMP/TOC bookmarks and binary layout & typography auditing. | `Playwright` · `PyMuPDF` |
-| [**`pmbtc-quant`**](https://github.com/mario89torres/pmbtc-quant) | Public Repository | Probabilistic prediction and liquidity framework for 15-min binary BTC markets with walk-forward backtesting. | `Node.js` · `Python` |
+| [**`pmbtc-quant`**](https://github.com/mario89torres/pmbtc-quant) | Public Repository | Research framework for 15-min BTC prediction markets: live Chainlink/Binance/order-book data, probability models, and Bonferroni-corrected backtests, including finding and replacing a simulator that could not lose money. | `Node.js` · `Python` · `SQLite` |
 | **GuardiasEscolares PRO** | Private Production | Offline-first PWA workforce scheduler (*GuardiasEscolares PRO*) with constraint satisfaction and `.ics` export. | `JavaScript` · `PWA` |
 | **Momio Justo Lab — Telemetry Engine** | Private Production | 24/7 store (`47.5M+` rows / `22.8 GB` SQLite WAL), `80.5K+` walk-forward samples, `85K+` controls, `39.3K+` latency probes, `364+` NLP catalogs, and `BBC micro:bit V2` dead-man switch. | `TypeScript` · `MCP` |
 
@@ -91,7 +91,7 @@ flowchart LR
 
 - [**_La IA Construye, el Humano Decide_**](https://www.amazon.com.mx/dp/B0HDY9NYZ5) *(AI Builds, The Human Decides — Vol. I, Amazon KDP Print & Kindle):* Engineering field manual on Human-in-the-Loop AI governance, probability calibration collapse, counterfactual controls, and live execution latency across `22.8 GB` of real-time market data.
 - [**_El Partido que No Ves_**](https://www.amazon.com.mx/dp/B0HLJZFYX1) *(The Hidden Game — Vol. II, Amazon KDP Print & Kindle):* Empirical spatial-temporal telemetry investigation analyzing `127.8K+` live snapshots and `32.8K+` physical vs. simulated events.
-- **Challenges of Smart Cities: How Smartphone Apps can Improve the Safety of Women** — Z. A. Montiel Fernández, M. A. Cruz Torres, J. Hidalgo Morgan, C. I. Peñaloza. *4th International Conference on Smart Grids and Smart Cities (ICSGS 2020)*, Osaka, Japan, 2020.
+- [**Challenges of Smart Cities: How Smartphone Apps can Improve the Safety of Women**](https://doi.org/10.1109/ICSGSC50906.2020.9248546) — Z. A. Montiel Fernández, M. A. Torres Cruz, J. Hidalgo Morgan, C. I. Peñaloza. *4th International Conference on Smart Grid and Smart Cities (ICSGSC 2020)*, Osaka, Japan. IEEE, 2020.
 
 ---
 
