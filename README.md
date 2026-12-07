@@ -7,6 +7,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mario--torres--toiram-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mario-torres-toiram)
 [![Email](https://img.shields.io/badge/Email-mario89torres%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mario89torres@gmail.com)
 
+**💬 [Chat with my CV agent](https://toiram-mario-torres-cv-agent.hf.space)** — ask about my experience in English or Spanish; it answers only from my public CV. · **📊 [Live RAG demo](https://huggingface.co/spaces/toiram/meridian-financial-rag-agent)**
+
 **English C1 (TOEFL iBT 110/120)** · Spanish Native · Mexico City / Hidalgo, Mexico (`GMT-6`) · Open to **AI Systems Engineer**, **AI Agent Orchestrator** & **MLOps** roles (Remote / Hybrid / On-Site)
 
 </div>
